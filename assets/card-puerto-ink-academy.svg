@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180" role="img" aria-label="Puerto Ink Academy: Next.js website and Expo phone app. Private repo, in progress.">
+  <defs>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7cf0c5" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7cf0c5" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7cf0c5" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="1" y="1" width="418" height="178" rx="14"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="418" height="178" rx="14" fill="#0b0d10" stroke="#7cf0c5" stroke-opacity="0.3"/>
+  <g clip-path="url(#c)">
+    <rect x="0" y="0" width="5" height="180" fill="#7cf0c5"/>
+    <rect x="-160" y="0" width="160" height="2" fill="url(#shine)">
+      <animate attributeName="x" from="-160" to="420" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="28" y="50" font-family="'Space Grotesk', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3">Puerto Ink Academy</text>
+  <circle cx="328" cy="44" r="4" fill="#f5b86b">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="396" y="48" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f5b86b">building</text>
+  <text x="28" y="86" font-family="'Space Grotesk', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b98a8">Next.js website and Expo phone app.</text><text x="28" y="106" font-family="'Space Grotesk', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8b98a8">Private repo, in progress.</text>
+  <rect x="28" y="128" width="68" height="26" rx="13" fill="none" stroke="#7cf0c5" stroke-opacity="0.45"/><text x="62" y="145" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e6edf3">Next.js</text><rect x="103.80000000000001" y="128" width="46" height="26" rx="13" fill="none" stroke="#7cf0c5" stroke-opacity="0.45"/><text x="127" y="145" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e6edf3">Expo</text><rect x="157.4" y="128" width="105" height="26" rx="13" fill="none" stroke="#7cf0c5" stroke-opacity="0.45"/><text x="210" y="145" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e6edf3">DigitalOcean</text>
+</svg>

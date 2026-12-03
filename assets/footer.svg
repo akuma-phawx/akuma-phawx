@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="100" viewBox="0 0 900 100" role="img" aria-label="Thanks for stopping by">
+  <clipPath id="c"><rect width="900" height="100" rx="14"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="900" height="100" fill="#0b0d10"/>
+    <path d="M0 64 Q37.5 48 75.0 64 T150 64 Q187.5 48 225.0 64 T300 64 Q337.5 48 375.0 64 T450 64 Q487.5 48 525.0 64 T600 64 Q637.5 48 675.0 64 T750 64 Q787.5 48 825.0 64 T900 64 Q937.5 48 975.0 64 T1050 64 Q1087.5 48 1125.0 64 T1200 64 Q1237.5 48 1275.0 64 T1350 64 Q1387.5 48 1425.0 64 T1500 64 Q1537.5 48 1575.0 64 T1650 64 Q1687.5 48 1725.0 64 T1800 64 V100 H0 Z" fill="#c9a7ff" fill-opacity="0.18">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 76 Q37.5 56 75.0 76 T150 76 Q187.5 56 225.0 76 T300 76 Q337.5 56 375.0 76 T450 76 Q487.5 56 525.0 76 T600 76 Q637.5 56 675.0 76 T750 76 Q787.5 56 825.0 76 T900 76 Q937.5 56 975.0 76 T1050 76 Q1087.5 56 1125.0 76 T1200 76 Q1237.5 56 1275.0 76 T1350 76 Q1387.5 56 1425.0 76 T1500 76 Q1537.5 56 1575.0 76 T1650 76 Q1687.5 56 1725.0 76 T1800 76 V100 H0 Z" fill="#7cf0c5" fill-opacity="0.22">
+      <animateTransform attributeName="transform" type="translate" from="-900 0" to="0 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="450" y="40" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#e6edf3">thanks for stopping by <tspan fill="#7cf0c5">✦</tspan> see you in the commits</text>
+</svg>
